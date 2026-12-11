@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Yvy Porã | Jardinagem consciente em Barão Geraldo, Campinas</title>
+<meta name="description" content="Poda, manutenção, plantio, saúde das plantas e criação de jardins em Barão Geraldo, Campinas. Jardinagem feita com cuidado e respeito pela natureza. Orçamento pelo WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 29C16 18 8 12 4 4c10 1 20 7 12 25zm0 0c0-9 5-14 12-17-1 9-6 15-12 17z' fill='%232f5d43'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mata:#1f3a2b; --folha:#2f5d43; --broto:#8aa86b; --terra:#a95c32;
+  --creme:#f6f1e6; --papel:#fbf8f2; --tinta:#1d2620; --cinza:#5b665e; --linha:#e2dccd;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--tinta);background:var(--papel);line-height:1.65;font-size:17px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;color:var(--mata)}
+h1{font-size:clamp(2.4rem,6vw,4.2rem)}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:.6rem}
+h3{font-size:1.3rem}
+.box{width:min(1120px,92%);margin:0 auto}
+.chapeu{display:inline-block;font-size:.85rem;font-weight:600;color:var(--terra);margin-bottom:.7rem}
+.sub{color:var(--cinza);max-width:60ch}
+section{padding:96px 0}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:20;background:rgba(251,248,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.topo .box{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca svg{width:30px;height:30px}
+.marca b{font-family:Fraunces,serif;font-size:1.45rem;color:var(--mata);font-weight:600}
+.menu{display:flex;gap:26px;font-size:.95rem}
+.menu a{text-decoration:none;color:var(--cinza)}
+.menu a:hover{color:var(--mata)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:600;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-zap{background:var(--folha);color:#fff}
+.btn-zap:hover{background:var(--mata)}
+.btn-linha{border:1.5px solid var(--mata);color:var(--mata);background:transparent}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.topo .btn{padding:10px 18px;font-size:.92rem}
+
+/* capa */
+.capa{padding:64px 0 90px;background:var(--creme)}
+.capa .box{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.capa p.sub{font-size:1.15rem;margin:1.2rem 0 2rem}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+.foto-capa{position:relative}
+.foto-capa img{border-radius:220px 220px 18px 18px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.selo{position:absolute;left:-22px;bottom:34px;background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:14px 18px;box-shadow:0 10px 30px rgba(31,58,43,.12);max-width:230px;font-size:.9rem}
+.selo b{display:block;font-family:Fraunces,serif;font-size:1.25rem;color:var(--mata)}
+.fatos{display:flex;gap:30px;margin-top:2.4rem;font-size:.92rem;color:var(--cinza);flex-wrap:wrap}
+.fatos b{display:block;color:var(--mata);font-size:1rem}
+
+/* nome */
+.nome{background:var(--mata);color:#e9efe6;padding:70px 0;text-align:center}
+.nome h2{color:#fff}
+.nome p{max-width:640px;margin:0 auto;color:#cfdccb}
+.nome em{font-family:Fraunces,serif;font-style:italic;color:var(--broto)}
+
+/* serviços */
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:2.6rem}
+.serv{background:#fff;border:1px solid var(--linha);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.serv img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.serv .icone{aspect-ratio:16/10;display:grid;place-items:center;background:var(--creme)}
+.serv .icone svg{width:64px;height:64px;stroke:var(--folha);fill:none;stroke-width:1.5}
+.serv div.txt{padding:22px 22px 26px}
+.serv h3{margin-bottom:.4rem}
+.serv p{color:var(--cinza);font-size:.97rem}
+.serv ul{margin:.8rem 0 0 1.1rem;color:var(--cinza);font-size:.93rem}
+
+/* história */
+.historia .box{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.historia img{border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+.historia p{margin-bottom:1rem;color:#36423a}
+.assinatura{font-family:Fraunces,serif;font-style:italic;font-size:1.3rem;color:var(--folha)}
+
+/* jeito */
+.jeito{background:var(--creme)}
+.pilares{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:2.4rem}
+.pilar{border-top:2px solid var(--folha);padding-top:18px}
+.pilar h3{font-size:1.12rem;margin-bottom:.3rem}
+.pilar p{color:var(--cinza);font-size:.95rem}
+
+/* como funciona */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:2.4rem;counter-reset:p}
+.passo{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:24px}
+.passo::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--folha);color:#fff;font-weight:600;margin-bottom:14px}
+.passo p{color:var(--cinza);font-size:.95rem}
+
+/* orçamento */
+.orc{background:var(--mata);color:#e9efe6}
+.orc .box{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.orc h2{color:#fff}
+.orc .sub{color:#cfdccb}
+form{background:var(--papel);color:var(--tinta);border-radius:18px;padding:28px;display:grid;gap:16px}
+label{font-weight:600;font-size:.92rem;display:grid;gap:6px}
+select,input,textarea{font:inherit;padding:12px 14px;border:1px solid #cfc8b7;border-radius:10px;background:#fff;color:var(--tinta)}
+textarea{min-height:90px;resize:vertical}
+.contato-lista{margin-top:2rem;display:grid;gap:14px}
+.contato-lista a,.contato-lista div{display:flex;gap:12px;align-items:center;text-decoration:none;color:#e9efe6}
+.contato-lista svg{width:22px;height:22px;fill:var(--broto);flex:none}
+
+footer{background:#16291e;color:#a9b8a6;padding:34px 0;font-size:.88rem}
+footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.flutuante{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.flutuante svg{width:30px;height:30px;fill:#fff}
+
+@media (max-width:900px){
+  .menu{display:none}
+  .capa .box,.historia .box,.orc .box{grid-template-columns:1fr;gap:40px}
+  .foto-capa{max-width:440px;margin:0 auto}
+  .selo{left:10px}
+  .grade{grid-template-columns:1fr 1fr}
+  .pilares,.passos{grid-template-columns:1fr 1fr}
+  section{padding:72px 0}
+}
+@media (max-width:600px){
+  .grade,.pilares,.passos{grid-template-columns:1fr}
+  .topo .btn span{display:none}
+  body{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="box">
+    <a class="marca" href="#inicio" aria-label="Yvy Porã, início">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29C16 18 8 12 4 4c10 1 20 7 12 25zm0 0c0-9 5-14 12-17-1 9-6 15-12 17z" fill="#2f5d43"/></svg>
+      <b>Yvy Porã</b>
+    </a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#servicos">Serviços</a>
+      <a href="#historia">Quem cuida</a>
+      <a href="#jeito">Nosso jeito</a>
+      <a href="#orcamento">Orçamento</a>
+    </nav>
+    <a class="btn btn-zap link-zap" href="https://wa.me/5519981801113"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+
+<section class="capa">
+  <div class="box">
+    <div>
+      <span class="chapeu">Jardinagem consciente · Barão Geraldo, Campinas</span>
+      <h1>Seu jardim cuidado com as mãos e com respeito à terra</h1>
+      <p class="sub">Poda, manutenção, plantio, saúde das plantas e criação de jardins. O Enrique cuida de cada planta como se fosse do próprio quintal.</p>
+      <div class="acoes">
+        <a class="btn btn-zap link-zap" href="https://wa.me/5519981801113"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Pedir orçamento</a>
+        <a class="btn btn-linha" href="#servicos">Ver serviços</a>
+      </div>
+      <div class="fatos">
+        <div><b>Atendimento local</b>Barão Geraldo e região</div>
+        <div><b>Orçamento sem compromisso</b>Visita para avaliar o jardim</div>
+      </div>
+    </div>
+    <div class="foto-capa">
+      <img src="img/enrique-no-gramado.jpg" alt="Enrique sentado no gramado trançando folhas de palmeira, com cestos prontos ao lado" width="1200" height="1013">
+      <div class="selo"><b>Yvy Porã</b>“terra bonita” em guarani</div>
+    </div>
+  </div>
+</section>
+
+<section class="nome" aria-labelledby="t-nome">
+  <div class="box">
+    <h2 id="t-nome">Por que <em>Yvy Porã</em>?</h2>
+    <p>Em guarani, <em>yvy</em> é terra e <em>porã</em> é bonita, boa. O nome resume o trabalho: deixar a terra saudável para que o jardim fique bonito por conta própria.</p>
+  </div>
+</section>
+
+<section id="servicos" aria-labelledby="t-serv">
+  <div class="box">
+    <span class="chapeu">Serviços</span>
+    <h2 id="t-serv">Tudo o que o seu jardim precisa</h2>
+    <p class="sub">Do vaso da varanda ao quintal grande. Cada serviço começa olhando a planta, o solo e o sol do lugar.</p>
+    <div class="grade">
+      <article class="serv">
+        <img src="img/poda.jpg" alt="Serrote de poda com cabo de madeira" loading="lazy" width="1280" height="853">
+        <div class="txt"><h3>Poda</h3><p>Poda de formação, limpeza e equilíbrio, no tempo certo de cada espécie.</p>
+        <ul><li>Árvores pequenas e frutíferas</li><li>Arbustos e cercas vivas</li><li>Palmeiras e folhagens</li></ul></div>
+      </article>
+      <article class="serv">
+        <div class="icone" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M8 50h48M14 50c2-10 8-16 18-16s16 6 18 16"/><path d="M32 34V14m0 0c-6 0-11 4-12 10 6 0 11-4 12-10zm0 6c5 0 9 3 10 8-5 0-9-3-10-8z"/></svg></div>
+        <div class="txt"><h3>Manutenção do jardim</h3><p>Visitas avulsas ou mensais para o jardim ficar sempre em dia.</p>
+        <ul><li>Corte e cuidado do gramado</li><li>Limpeza de canteiros e retirada de mato</li><li>Adubação e cobertura do solo</li></ul></div>
+      </article>
+      <article class="serv">
+        <img src="img/folhas.jpg" alt="Folha grande de costela-de-adão" loading="lazy" width="1280" height="960">
+        <div class="txt"><h3>Saúde das plantas</h3><p>Planta amarelando, com mancha ou com bicho? Primeiro o diagnóstico, depois o tratamento.</p>
+        <ul><li>Identificação de pragas e doenças</li><li>Tratamentos naturais sempre que possível</li><li>Recuperação de plantas fracas</li></ul></div>
+      </article>
+      <article class="serv">
+        <img src="img/plantio.jpg" alt="Canteiros elevados plantados num gramado" loading="lazy" width="1280" height="960">
+        <div class="txt"><h3>Plantio e transplante</h3><p>A planta certa no lugar certo: escolha de espécies, preparo da terra e plantio.</p>
+        <ul><li>Mudas, árvores e forrações</li><li>Troca de vasos e transplante</li><li>Preparo e correção do solo</li></ul></div>
+      </article>
+      <article class="serv">
+        <img src="img/paisagismo.jpg" alt="Caminho de jardim com flores roxas e canteiros" loading="lazy" width="1280" height="1280">
+        <div class="txt"><h3>Criação e reforma de jardins</h3><p>Projetos simples para transformar um quintal vazio num lugar para ficar.</p>
+        <ul><li>Canteiros, caminhos e bordaduras</li><li>Jardins para sombra ou sol pleno</li><li>Plantas nativas que pedem pouca água</li></ul></div>
+      </article>
+      <article class="serv">
+        <img src="img/horta.jpg" alt="Horta em canteiro elevado de madeira" loading="lazy" width="1280" height="960">
+        <div class="txt"><h3>Hortas e compostagem</h3><p>Comida e temperos plantados em casa, com o adubo feito do próprio lixo orgânico.</p>
+        <ul><li>Montagem de horta e canteiros</li><li>Ervas, temperos e PANC</li><li>Composteira caseira</li></ul></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="historia" class="historia" aria-labelledby="t-hist">
+  <div class="box">
+    <img src="img/enrique-trancando.jpg" alt="Enrique trançando folhas de palmeira sentado no gramado" loading="lazy" width="1200" height="896">
+    <div>
+      <span class="chapeu">Quem cuida do seu jardim</span>
+      <h2 id="t-hist">A natureza ensina devagar</h2>
+      <p>O Enrique aprendeu cedo que a terra devolve o cuidado que recebe. Antes de ser jardineiro, já trançava cestos e chapéus com folhas de palmeira, sentado no gramado, aprendendo com as plantas o tempo de cada coisa.</p>
+      <p>Daí veio o jeito de trabalhar: observar antes de cortar, entender por que uma planta adoece em vez de só aplicar veneno, e escolher espécies que combinam com o sol, a sombra e a água de cada quintal.</p>
+      <p>Para ele, cuidar de um jardim é um ato de consciência. Um jardim saudável refresca a casa, chama os pássaros e as abelhas e devolve um pedaço de natureza para a cidade.</p>
+      <p class="assinatura">Enrique, Yvy Porã</p>
+    </div>
+  </div>
+</section>
+
+<section id="jeito" class="jeito" aria-labelledby="t-jeito">
+  <div class="box">
+    <span class="chapeu">Nosso jeito</span>
+    <h2 id="t-jeito">Jardinagem consciente</h2>
+    <div class="pilares">
+      <div class="pilar"><h3>Observar primeiro</h3><p>Cada planta é avaliada antes de qualquer corte ou tratamento.</p></div>
+      <div class="pilar"><h3>Solo vivo</h3><p>Adubo orgânico, cobertura morta e compostagem para a terra se manter fértil.</p></div>
+      <div class="pilar"><h3>Menos química</h3><p>Tratamentos naturais sempre que possível, cuidando de quem mora e dos bichos.</p></div>
+      <div class="pilar"><h3>Nada se perde</h3><p>Galhos e folhas viram cobertura de solo ou adubo sempre que dá.</p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="t-como">
+  <div class="box">
+    <span class="chapeu">Como funciona</span>
+    <h2 id="t-como">Simples do começo ao fim</h2>
+    <div class="passos">
+      <div class="passo"><h3>Mensagem</h3><p>Você conta pelo WhatsApp o que precisa e manda fotos do jardim.</p></div>
+      <div class="passo"><h3>Visita</h3><p>O Enrique vai até o local para ver as plantas, o solo e o tamanho do serviço.</p></div>
+      <div class="passo"><h3>Orçamento</h3><p>Você recebe o valor fechado e combina o melhor dia.</p></div>
+      <div class="passo"><h3>Cuidado</h3><p>Serviço feito, área limpa e dicas para manter tudo bonito até a próxima visita.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="orcamento" class="orc" aria-labelledby="t-orc">
+  <div class="box">
+    <div>
+      <span class="chapeu" style="color:var(--broto)">Orçamento</span>
+      <h2 id="t-orc">Vamos cuidar do seu jardim?</h2>
+      <p class="sub">Preencha ao lado e a mensagem vai pronta para o WhatsApp do Enrique. Se puder, mande fotos do jardim na conversa.</p>
+      <div class="contato-lista">
+        <a class="link-zap" href="https://wa.me/5519981801113"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>(19) 98180-1113</a>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Barão Geraldo, Campinas/SP e região</div>
+      </div>
+    </div>
+    <form id="form-orc">
+      <label>Seu nome<input name="nome" autocomplete="name" required></label>
+      <label>Serviço
+        <select name="servico">
+          <option>Poda</option><option>Manutenção do jardim</option><option>Saúde das plantas</option>
+          <option>Plantio e transplante</option><option>Criação ou reforma de jardim</option><option>Horta e compostagem</option><option>Outro</option>
+        </select>
+      </label>
+      <label>Bairro<input name="bairro" placeholder="Ex.: Barão Geraldo"></label>
+      <label>Conte um pouco do jardim<textarea name="detalhe" placeholder="Tamanho, quais plantas, o que está acontecendo..."></textarea></label>
+      <button class="btn btn-zap" type="submit">Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="box">
+    <span>Yvy Porã · Jardinagem consciente · Barão Geraldo, Campinas/SP</span>
+    <span>Protótipo de demonstração · fotos de serviços: Wikimedia Commons (ver créditos)</span>
+  </div>
+</footer>
+
+<a class="flutuante link-zap" href="https://wa.me/5519981801113" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+
+<script>
+var ZAP='5519981801113';
+var txt=encodeURIComponent('Olá, Enrique! Vi o site da Yvy Porã e quero um orçamento.');
+document.querySelectorAll('.link-zap').forEach(function(a){a.href='https://wa.me/'+ZAP+'?text='+txt;a.target='_blank';a.rel='noopener';});
+document.getElementById('form-orc').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var msg='Olá, Enrique! Vim pelo site da Yvy Porã.\nNome: '+f.nome.value.trim()+'\nServiço: '+f.servico.value+(f.bairro.value.trim()?'\nBairro: '+f.bairro.value.trim():'')+(f.detalhe.value.trim()?'\nSobre o jardim: '+f.detalhe.value.trim():'');
+  window.open('https://wa.me/'+ZAP+'?text='+encodeURIComponent(msg),'_blank','noopener');
+});
+</script>
+</body>
+</html>
