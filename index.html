@@ -53,7 +53,10 @@ section{padding:96px 0}
 .capa p.sub{font-size:1.15rem;margin:1.2rem 0 2rem}
 .acoes{display:flex;flex-wrap:wrap;gap:14px}
 .foto-capa{position:relative}
-.foto-capa img{border-radius:220px 220px 18px 18px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.fotos-capa{position:relative;border-radius:220px 220px 18px 18px;overflow:hidden;aspect-ratio:4/5}
+.fotos-capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+.fotos-capa img.ativa{opacity:1}
+.fotos-capa img.rocadeira{object-position:72% center}
 .selo{position:absolute;left:-22px;bottom:34px;background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:14px 18px;box-shadow:0 10px 30px rgba(31,58,43,.12);max-width:230px;font-size:.9rem}
 .selo b{display:block;font-family:Fraunces,serif;font-size:1.25rem;color:var(--mata)}
 .fatos{display:flex;gap:30px;margin-top:2.4rem;font-size:.92rem;color:var(--cinza);flex-wrap:wrap}
@@ -127,7 +130,7 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .topo .btn span{display:none}
   body{font-size:16px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.fotos-capa img{transition:none}}
 </style>
 </head>
 <body>
@@ -166,7 +169,10 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       </div>
     </div>
     <div class="foto-capa">
-      <img src="img/enrique-no-gramado.jpg" alt="Enrique sentado no gramado trançando folhas de palmeira, com cestos prontos ao lado" width="1200" height="1013">
+      <div class="fotos-capa">
+        <img class="ativa" src="img/enrique-no-gramado.jpg" alt="Enrique sentado no gramado trançando folhas de palmeira, com cestos prontos ao lado" width="1200" height="1013">
+        <img class="rocadeira" src="img/rocadeira.jpg" alt="Jardineiro aparando a grama com roçadeira num jardim ensolarado" width="1100" height="807">
+      </div>
       <div class="selo"><b>Yvy Porã</b>“terra bonita” em guarani</div>
     </div>
   </div>
@@ -297,6 +303,12 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <a class="flutuante link-zap" href="https://wa.me/5519981801113" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
 
 <script>
+// Portada: troca as duas fotos a cada 5 segundos (para se a pessoa pede menos movimento)
+(function(){
+  var fotos=document.querySelectorAll('.fotos-capa img'),i=0;
+  if(fotos.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  setInterval(function(){fotos[i].classList.remove('ativa');i=(i+1)%fotos.length;fotos[i].classList.add('ativa');},5000);
+})();
 var ZAP='5519981801113';
 var txt=encodeURIComponent('Olá, Enrique! Vi o site da Yvy Porã e quero um orçamento.');
 document.querySelectorAll('.link-zap').forEach(function(a){a.href='https://wa.me/'+ZAP+'?text='+txt;a.target='_blank';a.rel='noopener';});
