@@ -63,7 +63,6 @@ section{padding:96px 0}
 .fotos-capa{position:relative;border-radius:220px 220px 18px 18px;overflow:hidden;aspect-ratio:4/5}
 .fotos-capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
 .fotos-capa img.ativa{opacity:1}
-.fotos-capa img.rocadeira{object-position:72% center}
 .selo{position:absolute;left:-22px;bottom:34px;background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:14px 18px;box-shadow:0 10px 30px rgba(31,58,43,.12);max-width:230px;font-size:.9rem}
 .selo b{display:block;font-family:Fraunces,serif;font-size:1.25rem;color:var(--mata)}
 .fatos{display:flex;gap:30px;margin-top:2.4rem;font-size:.92rem;color:var(--cinza);flex-wrap:wrap}
@@ -141,13 +140,12 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.fotos-capa img{transition:none}}
 
-/* portada: letras sobre fotos que trocam */
+/* capa: letras sobre fotos que trocam */
 .capa{position:relative;overflow:hidden;background:var(--mata);padding:120px 0 110px;min-height:82vh;display:flex;align-items:center}
 .capa .box{display:block;position:relative;z-index:2;max-width:1120px}
 .capa .box>div{max-width:640px}
 .fotos-capa{position:absolute;inset:0;border-radius:0;aspect-ratio:auto;z-index:0}
 .fotos-capa::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,32,23,.86) 0%,rgba(16,32,23,.62) 55%,rgba(16,32,23,.35) 100%)}
-.fotos-capa img.rocadeira{object-position:center}
 .capa .nome-marca,.capa h1{color:#fff}
 .capa .lema{color:#e3b48f}
 .capa p.sub{color:#e4ebe1}
@@ -167,7 +165,7 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <nav class="menu" aria-label="Seções">
       <a href="#servicos">Serviços</a>
       <a href="#historia">Quem cuida</a>
-      <a href="#jeito">Nosso jeito</a>
+      <a href="#jeito">Meu jeito</a>
       <a href="#orcamento">Orçamento</a>
     </nav>
     <a class="btn btn-zap link-zap" href="https://wa.me/5519981801113"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
@@ -179,7 +177,7 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <section class="capa">
   <div class="fotos-capa" aria-hidden="true">
     <img class="ativa" src="img/enrique-no-gramado.jpg" alt="" width="1200" height="1013">
-    <img class="rocadeira" src="img/rocadeira.jpg" alt="" width="1100" height="807">
+    <img class="podando" src="img/podando.jpg" alt="" width="1800" height="827">
   </div>
   <div class="box">
     <div>
@@ -191,7 +189,7 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         </div>
       </div>
       <h1><span class="sr-only">Yvy Porã: </span>Seu jardim cuidado com as mãos e com respeito à terra</h1>
-      <p class="sub">Poda, manutenção, plantio, saúde das plantas e criação de jardins. O Enrique cuida de cada planta como se fosse do próprio quintal.</p>
+      <p class="sub">Poda, manutenção, plantio, saúde das plantas e criação de jardins. Cuido de cada planta como se fosse do meu próprio quintal.</p>
       <div class="acoes">
         <a class="btn btn-zap link-zap" href="https://wa.me/5519981801113"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Pedir orçamento</a>
         <a class="btn btn-linha" href="#servicos">Ver serviços</a>
@@ -207,7 +205,7 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <section class="nome" aria-labelledby="t-nome">
   <div class="box">
     <h2 id="t-nome">Por que <em>Yvy Porã</em>?</h2>
-    <p>Em guarani, <em>yvy</em> é terra e <em>porã</em> é bonita, boa. O nome resume o trabalho: deixar a terra saudável para que o jardim fique bonito por conta própria.</p>
+    <p>Em guarani, <em>yvy</em> é terra e <em>porã</em> é bonita, boa. O nome resume o meu trabalho: deixar a terra saudável para que o jardim fique bonito por conta própria.</p>
   </div>
 </section>
 
@@ -215,7 +213,7 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div class="box">
     <span class="chapeu">Serviços</span>
     <h2 id="t-serv">Tudo o que o seu jardim precisa</h2>
-    <p class="sub">Do vaso da varanda ao quintal grande. Cada serviço começa olhando a planta, o solo e o sol do lugar.</p>
+    <p class="sub">Do vaso da varanda ao quintal grande. Cada serviço começa com um olhar atento para a planta, o solo e o sol do lugar.</p>
     <div class="grade">
       <article class="serv">
         <img src="img/poda.jpg" alt="Serrote de poda com cabo de madeira" loading="lazy" width="1280" height="853">
@@ -239,13 +237,13 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       </article>
       <article class="serv">
         <img src="img/paisagismo.jpg" alt="Caminho de jardim com flores roxas e canteiros" loading="lazy" width="1280" height="1280">
-        <div class="txt"><h3>Criação e reforma de jardins</h3><p>Projetos simples para transformar um quintal vazio num lugar para ficar.</p>
+        <div class="txt"><h3>Criação e reforma de jardins</h3><p>Projetos simples para transformar um quintal vazio num lugar gostoso de estar.</p>
         <ul><li>Canteiros, caminhos e bordaduras</li><li>Jardins para sombra ou sol pleno</li><li>Plantas nativas que pedem pouca água</li></ul></div>
       </article>
       <article class="serv">
         <img src="img/horta.jpg" alt="Horta em canteiro elevado de madeira" loading="lazy" width="1280" height="960">
-        <div class="txt"><h3>Hortas e compostagem</h3><p>Comida e temperos plantados em casa, com o adubo feito do próprio lixo orgânico.</p>
-        <ul><li>Montagem de horta e canteiros</li><li>Ervas, temperos e PANC</li><li>Composteira caseira</li></ul></div>
+        <div class="txt"><h3>Hortas e compostagem</h3><p>Comida e temperos plantados em casa, com adubo feito do lixo orgânico da própria casa.</p>
+        <ul><li>Montagem de horta e canteiros</li><li>Ervas, temperos e plantas comestíveis</li><li>Composteira caseira</li></ul></div>
       </article>
     </div>
   </div>
@@ -253,13 +251,13 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <section id="historia" class="historia" aria-labelledby="t-hist">
   <div class="box">
-    <img src="img/enrique-trancando.jpg" alt="Enrique trançando folhas de palmeira sentado no gramado" loading="lazy" width="1200" height="896">
+    <img src="img/enrique-trancando.jpg" alt="Enrique trançando folhas de palmeira sentado no gramado" loading="lazy" width="1140" height="896">
     <div>
       <span class="chapeu">Quem cuida do seu jardim</span>
       <h2 id="t-hist">A natureza ensina devagar</h2>
-      <p>O Enrique aprendeu cedo que a terra devolve o cuidado que recebe. Antes de ser jardineiro, já trançava cestos e chapéus com folhas de palmeira, sentado no gramado, aprendendo com as plantas o tempo de cada coisa.</p>
-      <p>Daí veio o jeito de trabalhar: observar antes de cortar, entender por que uma planta adoece em vez de só aplicar veneno, e escolher espécies que combinam com o sol, a sombra e a água de cada quintal.</p>
-      <p>Para ele, cuidar de um jardim é um ato de consciência. Um jardim saudável refresca a casa, chama os pássaros e as abelhas e devolve um pedaço de natureza para a cidade.</p>
+      <p>Eu sou o Enrique e gosto de trabalhar com as mãos. Com folhas de palmeira, tranço cestos e chapéus, sentado no gramado, sem pressa. Trançar me ensina a ter paciência e a respeitar o tempo de cada planta.</p>
+      <p>Levo esse mesmo jeito para os jardins: observo antes de cortar, procuro entender por que uma planta adoeceu antes de tratar e escolho espécies que combinam com o sol, a sombra e a água de cada quintal.</p>
+      <p>Para mim, cuidar de um jardim é um ato de consciência. Um jardim saudável refresca a casa, atrai pássaros e abelhas e devolve um pedaço de natureza à cidade. É por isso que faço jardinagem.</p>
       <p class="assinatura">Enrique, Yvy Porã</p>
     </div>
   </div>
@@ -267,12 +265,12 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <section id="jeito" class="jeito" aria-labelledby="t-jeito">
   <div class="box">
-    <span class="chapeu">Nosso jeito</span>
+    <span class="chapeu">Meu jeito</span>
     <h2 id="t-jeito">Jardinagem consciente</h2>
     <div class="pilares">
       <div class="pilar"><h3>Observar primeiro</h3><p>Cada planta é avaliada antes de qualquer corte ou tratamento.</p></div>
       <div class="pilar"><h3>Solo vivo</h3><p>Adubo orgânico, cobertura morta e compostagem para a terra se manter fértil.</p></div>
-      <div class="pilar"><h3>Menos química</h3><p>Tratamentos naturais sempre que possível, cuidando de quem mora e dos bichos.</p></div>
+      <div class="pilar"><h3>Menos química</h3><p>Tratamentos naturais sempre que possível, com cuidado por quem mora na casa e pelos bichos.</p></div>
       <div class="pilar"><h3>Nada se perde</h3><p>Galhos e folhas viram cobertura de solo ou adubo sempre que dá.</p></div>
     </div>
   </div>
@@ -284,8 +282,8 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <h2 id="t-como">Simples do começo ao fim</h2>
     <div class="passos">
       <div class="passo"><h3>Mensagem</h3><p>Você conta pelo WhatsApp o que precisa e manda fotos do jardim.</p></div>
-      <div class="passo"><h3>Visita</h3><p>O Enrique vai até o local para ver as plantas, o solo e o tamanho do serviço.</p></div>
-      <div class="passo"><h3>Orçamento</h3><p>Você recebe o valor fechado e combina o melhor dia.</p></div>
+      <div class="passo"><h3>Visita</h3><p>Vou até o local para ver as plantas, o solo e o tamanho do serviço.</p></div>
+      <div class="passo"><h3>Orçamento</h3><p>Você recebe o valor fechado e combinamos o melhor dia.</p></div>
       <div class="passo"><h3>Cuidado</h3><p>Serviço feito, área limpa e dicas para manter tudo bonito até a próxima visita.</p></div>
     </div>
   </div>
@@ -296,7 +294,7 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <div>
       <span class="chapeu" style="color:var(--broto)">Orçamento</span>
       <h2 id="t-orc">Vamos cuidar do seu jardim?</h2>
-      <p class="sub">Preencha ao lado e a mensagem vai pronta para o WhatsApp do Enrique. Se puder, mande fotos do jardim na conversa.</p>
+      <p class="sub">Preencha o formulário e a mensagem vai pronta para o meu WhatsApp. Se puder, mande fotos do jardim na conversa.</p>
       <div class="contato-lista">
         <a class="link-zap" href="https://wa.me/5519981801113"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>(19) 98180-1113</a>
         <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Barão Geraldo, Campinas/SP e região</div>
@@ -311,7 +309,7 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         </select>
       </label>
       <label>Bairro<input name="bairro" placeholder="Ex.: Barão Geraldo"></label>
-      <label>Conte um pouco do jardim<textarea name="detalhe" placeholder="Tamanho, quais plantas, o que está acontecendo..."></textarea></label>
+      <label>Conte um pouco do jardim<textarea name="detalhe" placeholder="Tamanho, quais plantas, o que está acontecendo…"></textarea></label>
       <button class="btn btn-zap" type="submit">Enviar pelo WhatsApp</button>
     </form>
   </div>
@@ -322,14 +320,14 @@ footer .box{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <footer>
   <div class="box">
     <span>Yvy Porã · Jardinagem consciente · Barão Geraldo, Campinas/SP</span>
-    <span>Protótipo de demonstração · fotos de serviços: Wikimedia Commons (ver créditos)</span>
+    <span>Protótipo de demonstração · fotos ilustrativas: Wikimedia Commons (<a href="creditos.html">ver créditos</a>)</span>
   </div>
 </footer>
 
 <a class="flutuante link-zap" href="https://wa.me/5519981801113" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
 
 <script>
-// Portada: troca as duas fotos a cada 6 segundos (para se a pessoa pede menos movimento)
+// Capa: troca as duas fotos a cada 6 segundos (não troca se a pessoa preferir menos movimento)
 (function(){
   var fotos=document.querySelectorAll('.fotos-capa img'),i=0;
   if(fotos.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
